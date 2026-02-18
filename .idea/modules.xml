@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AMDCalculator/AMDCalculator.iml" filepath="$PROJECT_DIR$/AMDCalculator/AMDCalculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AMDUtil/AMDUtil.iml" filepath="$PROJECT_DIR$/AMDUtil/AMDUtil.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MyLibrarie.iml" filepath="$PROJECT_DIR$/MyLibrarie.iml" />
+    </modules>
+  </component>
+</project>
